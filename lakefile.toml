@@ -1,0 +1,22 @@
+name = "JSP000260"
+defaultTargets = ["StatementCheck"]
+
+[[require]]
+name = "mathlib"
+git = "https://github.com/leanprover-community/mathlib4"
+rev = "d13f23b723b8a846827a245b89c10fc7d3f11612"
+
+[[require]]
+name = "project06"
+git = "https://github.com/AndrewVSutherland/alpoge-anon-claude"
+rev = "91ea0fd91b5fa65ae27c3b5a743ea0b3a856fb14"
+subDir = "projects/06-vojta"
+
+[[lean_lib]]
+name = "PublicSharp"
+
+[[lean_lib]]
+name = "Solution"
+
+[[lean_lib]]
+name = "StatementCheck"
